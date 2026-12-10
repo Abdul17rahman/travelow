@@ -4,26 +4,31 @@ import ScrollToHash from "./components/ScrollToHash";
 import Landing from "./features/landing/Landing";
 import Launch from "./features/landing/Launch";
 
-const router = createBrowserRouter([
+const router = createBrowserRouter(
+  [
+    {
+      path: "/",
+      element: (
+        <>
+          <ScrollToHash />
+          <Landing />
+        </>
+      ),
+    },
+    {
+      path: "/launch",
+      element: (
+        <>
+          <ScrollToHash />
+          <Launch />
+        </>
+      ),
+    },
+  ],
   {
-    path: "/",
-    element: (
-      <>
-        <ScrollToHash />
-        <Landing />
-      </>
-    ),
+    basename: import.meta.env.BASE_URL,
   },
-  {
-    path: "/launch",
-    element: (
-      <>
-        <ScrollToHash />
-        <Launch />
-      </>
-    ),
-  },
-]);
+);
 
 function App() {
   return <RouterProvider router={router} />;
