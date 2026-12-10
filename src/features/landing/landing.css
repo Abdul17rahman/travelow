@@ -802,7 +802,7 @@ dialog[open] {
   border-radius: 28px;
   overflow: hidden;
   position: relative;
-  margin-top: 150px;
+  margin-top: 90px;
   z-index: 5;
   box-shadow: 0 30px 70px rgba(0, 0, 0, 0.45);
 }
@@ -1311,7 +1311,17 @@ input[type="range"]::-moz-range-thumb {
     grid-template-columns: 1fr;
   }
 }
+@media (max-width: 860px) {
+  .tiles .wrap {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 15px;
+  }
+}
+
 @media (max-width: 420px) {
+  .tiles .wrap {
+    grid-template-columns: 1fr;
+  }
   .svcs {
     grid-template-columns: 1fr;
   }
