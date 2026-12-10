@@ -5,12 +5,14 @@ import "./Landing.css";
 import Header from "../../components/Header";
 import DestinationDialog from "../../components/DestinationDialog";
 
+const imgBase = `${import.meta.env.BASE_URL}`;
+
 const destinations = [
   {
     name: "Zanzibar",
     country: "Tanzania",
     category: "beach",
-    image: "/assets/images/zanzibar.jpg",
+    image: `${imgBase}/assets/images/zanzibar.jpg`,
     alt: "Turquoise sea and white sand beach in Zanzibar",
     description:
       "Powder-white sand, spice markets and warm Indian Ocean water.",
@@ -27,7 +29,7 @@ const destinations = [
     name: "Kasese",
     country: "Uganda",
     category: "city",
-    image: "/assets/images/kasese.jpg",
+    image: `${imgBase}/assets/images/kasese.jpg`,
     alt: "Kasese city street with mountains in the background",
     description:
       "A gateway to the Rwenzori mountains and Queen Elizabeth National Park.",
@@ -44,7 +46,7 @@ const destinations = [
     name: "Serengeti",
     country: "Tanzania",
     category: "wild",
-    image: "/assets/images/serengeti.jpg",
+    image: `${imgBase}/assets/images/serengeti.jpg`,
     alt: "Acacia tree on the Serengeti plains at sunset",
     description: "Open plains, big skies and wildlife at dawn.",
     long: "One of Africa’s most famous national parks, known for wide grasslands and game drives that start at first light.",
@@ -60,7 +62,7 @@ const destinations = [
     name: "Kyoto",
     country: "Japan",
     category: "city",
-    image: "/assets/images/kyoto.jpg",
+    image: `${imgBase}/assets/images/kyoto.jpg`,
     alt: "Red torii gates in Kyoto",
     description: "Temples, tea houses and quiet lanes worth getting lost in.",
     long: "Japan’s old capital pairs historic temples and gardens with narrow lanes, tea houses and seasonal food.",
@@ -76,7 +78,7 @@ const destinations = [
     name: "Masai Mara",
     country: "Kenya",
     category: "wild",
-    image: "/assets/images/masai-mara.jpg",
+    image: `${imgBase}/assets/images/masai-mara.jpg`,
     alt: "Masai Mara wildlife reserve",
     description: "Savannahs, big skies and wildlife at dawn.",
     long: "One of Africa’s most famous national parks, known for wide grasslands and game drives that start at first light.",
@@ -92,7 +94,7 @@ const destinations = [
     name: "Swiss Alps",
     country: "Switzerland",
     category: "mount",
-    image: "/assets/images/alps.jpg",
+    image: `${imgBase}/assets/images/alps.jpg`,
     alt: "Snow-capped Swiss Alps above a lake",
     description: "Scenic rail journeys, alpine lakes and high trails.",
     long: "Tall peaks, clear lakes and mountain villages, easy to reach by some of the world’s most scenic train routes.",
@@ -108,7 +110,7 @@ const destinations = [
     name: "Maldives",
     country: "Maldives",
     category: "beach",
-    image: "/assets/images/maldives.jpg",
+    image: `${imgBase}/assets/images/maldives.jpg`,
     alt: "Overwater villas on a Maldives lagoon",
     description: "Lagoons, reefs and slow days by the water.",
     long: "A scattering of low islands and atolls known for calm lagoons, coral reefs and overwater stays.",
@@ -124,7 +126,7 @@ const destinations = [
     name: "Lisbon",
     country: "Portugal",
     category: "city",
-    image: "/assets/images/lisbon.jpg",
+    image: `${imgBase}/assets/images/lisbon.jpg`,
     alt: "Yellow tram in a Lisbon street",
     description: "Hilltop views, tiled streets and long seafood lunches.",
     long: "A hilly coastal capital of tiled facades, old trams and sunny viewpoints over the river.",
@@ -140,7 +142,7 @@ const destinations = [
     name: "Cairo",
     country: "Egypt",
     category: "city",
-    image: "/assets/images/cairo.jpg",
+    image: `${imgBase}/assets/images/cairo.jpg`,
     alt: "Pyramids of Giza in the distance",
     description: "Ancient history, bustling markets and delicious cuisine.",
     long: "A historic city known for its ancient monuments, vibrant markets and rich culinary scene.",
