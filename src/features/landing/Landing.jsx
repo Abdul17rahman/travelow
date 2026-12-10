@@ -296,7 +296,7 @@ export default function Landing() {
               <p className="sub">
                 From weekend escapes to unforgettable adventures, discover
                 destinations, find the best deals, and build a trip that fits
-                your budget. Your next trip starts with here.
+                your budget. Your next trip starts right here.
               </p>
               <div className="acts">
                 <Link className="btn btn-coral" to="/launch#waitlist">
