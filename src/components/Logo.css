@@ -1,0 +1,60 @@
+.travelow-logo {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  text-decoration: none;
+  cursor: pointer;
+}
+
+.travelow-logo-icon {
+  position: relative;
+  display: grid;
+  place-items: center;
+  width: 36px;
+  height: 36px;
+  flex-shrink: 0;
+  border-radius: 50%;
+  background: var(--primary, #35d1c0);
+  color: var(--primary-foreground, #06161b);
+  box-shadow: 0 4px 14px rgba(53, 209, 192, 0.25);
+}
+
+.travelow-logo-icon svg {
+  width: 20px;
+  height: 20px;
+}
+
+.travelow-logo-text {
+  font-family: "Manrope", sans-serif;
+  font-size: 30px;
+  font-weight: 800;
+  letter-spacing: -0.5px;
+  line-height: 1;
+  color: var(--heading, #c9ebf5);
+}
+
+.travelow-logo:hover .travelow-logo-icon {
+  transform: translateY(-1px);
+  box-shadow: 0 6px 18px rgba(53, 209, 192, 0.35);
+}
+
+.travelow-logo-icon {
+  transition:
+    transform 0.2s ease,
+    box-shadow 0.2s ease;
+}
+
+@media (max-width: 480px) {
+  .travelow-logo {
+    gap: 8px;
+  }
+
+  .travelow-logo-icon {
+    width: 33px;
+    height: 33px;
+  }
+
+  .travelow-logo-text {
+    font-size: 18px;
+  }
+}
